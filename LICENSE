@@ -1,0 +1,13 @@
+Copyright (c) 2026 コウ
+
+このリポジトリの翻訳データ（data/）と、ツールのソースコード（src/、tools/）の著作権は、作者（コウ）にあります。
+
+- 個人で楽しむ範囲での利用に限ります。
+- 販売や有料での配布など、商用利用はしないでください。
+- このパッチを使ったゲームの配信や、動画の投稿もしないでください。
+- 利用は自己責任でお願いします。このパッチを使ったことで起きた不具合や損害について、作者は責任を負いません。
+
+次のものには、この文書は適用されません。
+
+- fonts/ のフォント：SIL Open Font License 1.1 で配布されています（fonts/OFL.txt を参照）。
+- South Park: The Fractured But Whole：ゲームの著作権は、Ubisoft Entertainment / South Park Digital Studios LLC ほか各権利者に帰属します。

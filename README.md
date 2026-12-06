@@ -24,7 +24,7 @@ Steam 版『South Park: The Fractured But Whole』のメニュー、アイテム
 ## 動作環境
 
 - Windows 10 / 11
-- Steam 版の South Park: The Fractured But Whole
+- Steam 版の South Park: The Fractured But Whole（インストール済みで、一度起動してゲームが正常に動くことを確認しておいてください）
   - DLC（「Danger Deck」「From Dusk Till Casa Bonita」「Bring the Crunch」）の文章も日本語になります。
 - ゲームの言語設定は **English（英語）** にしてください。
 

@@ -140,7 +140,7 @@ python src\patcher.py
 
 ## クレジット・ライセンス
 
-- 翻訳：コウ（機械翻訳も含む）
+- 翻訳：みー（機械翻訳も含む）
 - 翻訳データとツールのソースコード（`data/`、`src/`、`tools/`）：個人利用のみ、商用利用禁止（[`LICENSE`](LICENSE)）
 - フォント：BIZ UDPゴシック Bold（Copyright 2022 The BIZ UDGothic Project Authors）を、ゲームの表示に合わせて80%に縮小したもの
   - SIL Open Font License 1.1 で配布されています。ライセンス全文は [`fonts/OFL.txt`](fonts/OFL.txt) を参照してください。
